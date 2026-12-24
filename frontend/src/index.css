@@ -1,0 +1,169 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+/* =========================================
+   CAREERTRACK - GLOBAL DESIGN SYSTEM
+========================================= */
+
+:root {
+    font-family: 'DM Sans', sans-serif;
+
+    color: #edf7ef;
+    background: #08150e;
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+
+    --bg-primary: #08150e;
+    --bg-secondary: #10271b;
+    --bg-card: #142c1d;
+
+    --accent: #8bf0a5;
+    --accent-light: #b2ffc3;
+
+    --text-primary: #edf7ef;
+    --text-secondary: #91aa98;
+    --text-muted: #718d79;
+
+    --border: rgba(139, 240, 165, 0.12);
+
+    --radius-sm: 10px;
+    --radius-md: 15px;
+    --radius-lg: 20px;
+
+    --transition: 0.3s ease;
+}
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* HTML */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 25px;
+}
+
+/* BODY */
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            ellipse at 80% 0%,
+            rgba(23, 60, 39, 0.65) 0%,
+            transparent 38%
+        ),
+        var(--bg-primary);
+
+    color: var(--text-primary);
+
+    font-family: 'DM Sans', sans-serif;
+
+    overflow-x: hidden;
+}
+
+/* TYPOGRAPHY */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Manrope', sans-serif;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* BUTTONS */
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* LINKS */
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* IMAGES */
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* SELECTION */
+
+::selection {
+    background: var(--accent);
+    color: #08150e;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #08150e;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #31583d;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #8bf0a5;
+}
+
+/* DISABLED ELEMENTS */
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
